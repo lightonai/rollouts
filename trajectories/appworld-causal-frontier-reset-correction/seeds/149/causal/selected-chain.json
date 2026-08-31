@@ -1,0 +1,54 @@
+{
+  "edges": [
+    {
+      "class": "observed_unlock",
+      "episode": 1,
+      "matched_failure_attempt": 1,
+      "non_bound_arguments_held_equal": true,
+      "source": 2,
+      "target": 3
+    },
+    {
+      "class": "required_result_binding",
+      "episode": 1,
+      "source": 3,
+      "source_path": [
+        "access_token"
+      ],
+      "target": 4,
+      "target_path": [
+        "access_token"
+      ]
+    },
+    {
+      "class": "required_result_binding",
+      "episode": 1,
+      "source": 4,
+      "source_path": [
+        "sent_email_thread_id"
+      ],
+      "target": 5,
+      "target_path": [
+        "email_thread_id"
+      ]
+    }
+  ],
+  "episode": 1,
+  "preliminary_gate": {
+    "durable_effect_actions": 3,
+    "edge_classes": {
+      "observed_unlock": 1,
+      "required_result_binding": 2
+    },
+    "passed": true,
+    "path_length": 4,
+    "strong_edge_count": 3
+  },
+  "selection": "longest_directed_strong_edge_path_no_backfill",
+  "steps": [
+    2,
+    3,
+    4,
+    5
+  ]
+}

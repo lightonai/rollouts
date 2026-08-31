@@ -1,0 +1,22 @@
+{
+  "attempt_id": "hydrogym-stability-and-causal-horizon",
+  "environment": "HydroGym Kolmogorov flow",
+  "execution_classification": "executed",
+  "approaches": [
+    {
+      "source_attempt": "metra-stability-dev-seed-101-v1",
+      "result": "Both matched arms became non-finite before evaluation or task induction. Forensic replay localized the first failures to DNS step 1105 at different Runge-Kutta substages."
+    },
+    {
+      "source_attempt": "robust-native-seed-23-v2",
+      "result": "Five positive replays passed, but the native gate failed and only one fixed-horizon action interval was deletion-essential."
+    }
+  ],
+  "outcome": {
+    "accepted_task_population": false,
+    "hosted_solver_attempts": 0,
+    "strongest_limitation": "The examined evidence was numerically fragile, causally trivial, or development-seed contaminated."
+  },
+  "trajectory_inclusion": "omitted",
+  "trajectory_omission_reason": "Published root trajectory files were indexes into large native arrays and runtime trees rather than complete standalone trajectories."
+}

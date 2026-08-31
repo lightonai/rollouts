@@ -1,0 +1,13 @@
+{
+  "edges": [],
+  "episode": null,
+  "preliminary_gate": {
+    "durable_effect_actions": 0,
+    "edge_classes": {},
+    "passed": false,
+    "path_length": 0,
+    "strong_edge_count": 0
+  },
+  "selection": "longest_directed_strong_edge_path_no_backfill",
+  "steps": []
+}

@@ -1,0 +1,24 @@
+{
+  "arm": "causal",
+  "backtracks": 0,
+  "base_identity": "a347a2f28c83f770ffee39b6b5a5017692493c6831acb038ea3a75a82432c51a",
+  "committed_attempts": 5,
+  "edge_checks_passed": true,
+  "hosted_model_calls": 0,
+  "preliminary_gate": {
+    "durable_effect_actions": 3,
+    "edge_classes": {
+      "observed_unlock": 1,
+      "required_result_binding": 2
+    },
+    "passed": true,
+    "path_length": 4,
+    "strong_edge_count": 3
+  },
+  "replay_passed": true,
+  "reset_count": 5,
+  "salt_sha256": "2771881e4aa31f063199aa0cb660230afc8f3449491c44981d1a9551972604c1",
+  "seed": 151,
+  "status": "validated_chain",
+  "successful_base_identity_assertion_count": 5
+}

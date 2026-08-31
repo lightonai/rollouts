@@ -1,0 +1,3 @@
+{"class":"observed_unlock","outcome":"native_failure","passed":true,"source":2,"target":3}
+{"class":"required_result_binding","outcome":"missing_required_public_result","passed":true,"source":3,"target":4}
+{"class":"required_result_binding","outcome":"missing_required_public_result","passed":true,"source":4,"target":5}

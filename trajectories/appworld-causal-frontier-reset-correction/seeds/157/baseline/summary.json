@@ -1,0 +1,21 @@
+{
+  "arm": "baseline",
+  "backtracks": 0,
+  "base_identity": "a347a2f28c83f770ffee39b6b5a5017692493c6831acb038ea3a75a82432c51a",
+  "committed_attempts": 24,
+  "edge_checks_passed": false,
+  "hosted_model_calls": 0,
+  "preliminary_gate": {
+    "durable_effect_actions": 0,
+    "edge_classes": {},
+    "passed": false,
+    "path_length": 0,
+    "strong_edge_count": 0
+  },
+  "replay_passed": false,
+  "reset_count": 1,
+  "salt_sha256": "20d52f0dc680c58d6a4b0c24e696896f35921568dc72a41cf64d57f2594d3b8a",
+  "seed": 157,
+  "status": "no_validated_chain",
+  "successful_base_identity_assertion_count": 1
+}

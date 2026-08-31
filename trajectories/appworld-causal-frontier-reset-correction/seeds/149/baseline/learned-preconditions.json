@@ -1,0 +1,182 @@
+{
+  "failed_action_signatures": 22,
+  "failure_count": 22,
+  "failures": [
+    {
+      "action_sha256": "feeafd068a9302a298526140db50f17624afb57de171b2198fd22a8cdfb935b1",
+      "api": "todoist.send_project_invite",
+      "attempt": 1,
+      "class": "missing_state_or_precondition",
+      "episode": 1,
+      "error_sha256": "bea1c304cbe0d2da0a9f214ce8485bba245314e5174cd07a3e7d5a21fff6d21f"
+    },
+    {
+      "action_sha256": "4260435754afffa48fba06c226526968115b79a8dc6e297d480993eebf59de77",
+      "api": "gmail.forward_email_from_thread",
+      "attempt": 2,
+      "class": "missing_state_or_precondition",
+      "episode": 1,
+      "error_sha256": "79ac177d49e25f733f83e8459a1ebaef47078779a4bcaf21249d72d079e912eb"
+    },
+    {
+      "action_sha256": "45f99a4fa871749283f7ea1d63cb95b0e200b3dac413711900139c34d8dd90c9",
+      "api": "simple_note.logout",
+      "attempt": 3,
+      "class": "missing_state_or_precondition",
+      "episode": 1,
+      "error_sha256": "a3a05e218805f3b4291483b2d867eda687775780cff1e43b14ad6bc915f78769"
+    },
+    {
+      "action_sha256": "6919d3789eacc1bd4c44490f3e9a129aca3989d51d74a225284991ae17cd2bef",
+      "api": "spotify.delete_album_review",
+      "attempt": 4,
+      "class": "missing_state_or_precondition",
+      "episode": 1,
+      "error_sha256": "bf1f57bd740d90febda7fdeff07d85bbb3ce2d1d2069f0eca96e75c8198322d7"
+    },
+    {
+      "action_sha256": "814a3d1df704442001f65f2cad922c90fa0b74183f2002facd7a0e46e0805073",
+      "api": "amazon.verify_account",
+      "attempt": 5,
+      "class": "missing_state_or_precondition",
+      "episode": 1,
+      "error_sha256": "2af4204900249d894e822d6ab70df5261c28dd5c79df96fb124b851d6c9040af"
+    },
+    {
+      "action_sha256": "898e2e1f867575a3efa0d30d464ca0e0cf07c63cab9c0dc7a4172477f5016c45",
+      "api": "splitwise.show_expense",
+      "attempt": 6,
+      "class": "missing_state_or_precondition",
+      "episode": 1,
+      "error_sha256": "fd333c9b3dabd650c05d6ab0d920d966ef143dbdb1eb6db5271e6ffb373d298c"
+    },
+    {
+      "action_sha256": "bb4616e48c7656f0fb40dc25d96c1c65dcb366d53461b1ae530f5f6a324e8b13",
+      "api": "file_system.create_file",
+      "attempt": 7,
+      "class": "missing_state_or_precondition",
+      "episode": 1,
+      "error_sha256": "370a0d0fa72b7080ab15bb6484a12ed9d182a386fc1a17e10ec81b902262b0d8"
+    },
+    {
+      "action_sha256": "56b1e61e58c88b1e5d2634f6b20299c91081865ce4c7f49cbf7d35d47a760a6c",
+      "api": "venmo.update_transaction",
+      "attempt": 8,
+      "class": "missing_state_or_precondition",
+      "episode": 1,
+      "error_sha256": "2a4179d7ef5db7bedbbf9ee5a3cd24c986198e37b69dd4cfaef6b36bfbb46a56"
+    },
+    {
+      "action_sha256": "2b5c486c64af2aa24295daf2d4e6f8372127d525d7d5c8684b8bd281b123c76a",
+      "api": "phone.show_text_message_window",
+      "attempt": 9,
+      "class": "missing_state_or_precondition",
+      "episode": 1,
+      "error_sha256": "fccdfa03815281609f64a998c812f8523d7417c365083678ff6625a6f01b4084"
+    },
+    {
+      "action_sha256": "43848eebbcbdc66e1d35c8b2e78195609a162cca02113f3a5855f5f0277c8fef",
+      "api": "phone.update_account_name",
+      "attempt": 10,
+      "class": "missing_state_or_precondition",
+      "episode": 1,
+      "error_sha256": "fccdfa03815281609f64a998c812f8523d7417c365083678ff6625a6f01b4084"
+    },
+    {
+      "action_sha256": "61b1bfb8605085cb3335a8c5e3ac4412f441fdd5a084a3e9a1b17894b89f8fea",
+      "api": "file_system.update_file",
+      "attempt": 11,
+      "class": "missing_state_or_precondition",
+      "episode": 1,
+      "error_sha256": "370a0d0fa72b7080ab15bb6484a12ed9d182a386fc1a17e10ec81b902262b0d8"
+    },
+    {
+      "action_sha256": "3797caa23aa760f8dafec471a1f37281e6043b5ce175198109eabe4e9a280927",
+      "api": "phone.send_text_message",
+      "attempt": 13,
+      "class": "missing_state_or_precondition",
+      "episode": 1,
+      "error_sha256": "fccdfa03815281609f64a998c812f8523d7417c365083678ff6625a6f01b4084"
+    },
+    {
+      "action_sha256": "9290e4717a4ee8247e1ee85896221085cf7f5b48d07b7d8d432c94977c5c5d6e",
+      "api": "phone.update_contact",
+      "attempt": 14,
+      "class": "missing_state_or_precondition",
+      "episode": 1,
+      "error_sha256": "fccdfa03815281609f64a998c812f8523d7417c365083678ff6625a6f01b4084"
+    },
+    {
+      "action_sha256": "c38641885ab05885db9b07e361780dfb14e95396f5f4a70425798e4be0741964",
+      "api": "venmo.show_account",
+      "attempt": 15,
+      "class": "missing_state_or_precondition",
+      "episode": 1,
+      "error_sha256": "2a4179d7ef5db7bedbbf9ee5a3cd24c986198e37b69dd4cfaef6b36bfbb46a56"
+    },
+    {
+      "action_sha256": "cc12e956976047c759f85ca862443d66adeececdec15953c2fa2a86d468657d0",
+      "api": "amazon.subscribe_prime",
+      "attempt": 16,
+      "class": "missing_state_or_precondition",
+      "episode": 1,
+      "error_sha256": "52de6a67f1eee3cb2692078e4993fe614ebe403a1776d09bcb186ef71ac68ad1"
+    },
+    {
+      "action_sha256": "7aab5212f5c7222d7a68b27a9fa4b40bf831fced014948406ac858fd4b7ee439",
+      "api": "amazon.update_product_question_answer",
+      "attempt": 17,
+      "class": "missing_state_or_precondition",
+      "episode": 1,
+      "error_sha256": "52de6a67f1eee3cb2692078e4993fe614ebe403a1776d09bcb186ef71ac68ad1"
+    },
+    {
+      "action_sha256": "26748571cc4ef729b98328ec7add6d268de84ba753436836a3d4db34fba631fc",
+      "api": "splitwise.download_payment_receipt_file",
+      "attempt": 18,
+      "class": "missing_state_or_precondition",
+      "episode": 1,
+      "error_sha256": "fd333c9b3dabd650c05d6ab0d920d966ef143dbdb1eb6db5271e6ffb373d298c"
+    },
+    {
+      "action_sha256": "91dcdc1dd5d59b1257154a65c80e235eb4d7da0c794e848555903cef5c346558",
+      "api": "spotify.show_account",
+      "attempt": 19,
+      "class": "missing_state_or_precondition",
+      "episode": 1,
+      "error_sha256": "bf1f57bd740d90febda7fdeff07d85bbb3ce2d1d2069f0eca96e75c8198322d7"
+    },
+    {
+      "action_sha256": "bfff6d61469beba15960fe25eded5ed6c66379183782be2d38bb94ed80e5e18e",
+      "api": "spotify.show_album_library",
+      "attempt": 20,
+      "class": "missing_state_or_precondition",
+      "episode": 1,
+      "error_sha256": "bf1f57bd740d90febda7fdeff07d85bbb3ce2d1d2069f0eca96e75c8198322d7"
+    },
+    {
+      "action_sha256": "e538c23ad5099d241b7f94723c3dbdaacadf6c31b2bd2e5ce63a12cdc02da7a7",
+      "api": "splitwise.create_group",
+      "attempt": 21,
+      "class": "missing_state_or_precondition",
+      "episode": 1,
+      "error_sha256": "fd333c9b3dabd650c05d6ab0d920d966ef143dbdb1eb6db5271e6ffb373d298c"
+    },
+    {
+      "action_sha256": "39b56149d3ca2b0c75603f0976d7f3150aee5523aa9e0830f7f68daa951a9cd6",
+      "api": "phone.show_account",
+      "attempt": 23,
+      "class": "missing_state_or_precondition",
+      "episode": 1,
+      "error_sha256": "fccdfa03815281609f64a998c812f8523d7417c365083678ff6625a6f01b4084"
+    },
+    {
+      "action_sha256": "5c51c97e05018ba782b89369bb7619be5b569053169d8ef14d0151be71841b5a",
+      "api": "splitwise.show_no_group_payments",
+      "attempt": 24,
+      "class": "missing_state_or_precondition",
+      "episode": 1,
+      "error_sha256": "fd333c9b3dabd650c05d6ab0d920d966ef143dbdb1eb6db5271e6ffb373d298c"
+    }
+  ]
+}

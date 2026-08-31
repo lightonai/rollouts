@@ -1,0 +1,20 @@
+{
+  "attempt_id": "appworld-semantic-prior-stage1-cycle-01",
+  "environment": "AppWorld",
+  "execution_classification": "pre_execution_rejected",
+  "approach": "three matched semantic-prior arms with deterministic paired scheduling",
+  "actual_execution": {
+    "component_tests_passed_in_private_prototype": 243,
+    "static_preflight_run": false,
+    "environment_actions": 0,
+    "hosted_requests": 0,
+    "tasks_emitted": 0
+  },
+  "rejection": {
+    "off_peak_maximum_usd": 41.45872896,
+    "peak_maximum_usd": 82.91745792,
+    "cycle_cap_usd": 24.0,
+    "source_closure_passed": false,
+    "strongest_limitation": "The frozen workload exceeded its cost gates, and passing component tests did not establish a coherent end-to-end artifact consumer."
+  }
+}

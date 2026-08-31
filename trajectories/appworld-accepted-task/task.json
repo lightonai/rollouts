@@ -1,0 +1,1188 @@
+{
+  "admission": {
+    "accepted_for_rl": false,
+    "solver_calibrated": true,
+    "verified_reachable": true
+  },
+  "classification": "executed",
+  "environment": "AppWorld",
+  "environment_revision": "a072b7a86e7c1d5b1d7175659d750ebb9b79f10a",
+  "instruction": "In the Phone app, create an account for John Doe with phone number 5551234567 and password <redacted-synthetic-password>. In that account, add exactly one contact named Alice Smith with email alice.smith@example.com and phone number 5559876543. Leave relationships, birthday, home address, and work address empty, and make no other persistent changes.",
+  "metrics": {
+    "accepted_for_rl_tasks": 0,
+    "alternate_valid": {
+      "accepted": true,
+      "total": 1
+    },
+    "candidate_id": "appworld-phone-account-contact-seed-17",
+    "causal_horizon": {
+      "all_single_action_deletions_rejected": true,
+      "bounded_public_slice": [
+        "phone.signup",
+        "phone.login",
+        "phone.add_contact"
+      ],
+      "native_action_horizon": 3,
+      "no_dependency_respecting_sequence_of_length_at_most_two": true,
+      "passed": true,
+      "scope": "bounded discovered public-action slice; not a global shortest-path proof",
+      "state_mutation_horizon": 2
+    },
+    "counterfactuals": {
+      "rejected": 6,
+      "total": 6
+    },
+    "estimated_cost_usd_off_peak": {
+      "instruction_realization": 0.0008586600000000001,
+      "solver": 0.13030049999999999,
+      "total": 0.13115916
+    },
+    "native_gate_passed": true,
+    "positive_replays": {
+      "passed": 2,
+      "total": 2
+    },
+    "solver": {
+      "access_isolation_passed": true,
+      "attempts": [
+        {
+          "attempt_id": "attempt-01",
+          "completed": true,
+          "estimated_cost_usd_off_peak": 0.017998860000000002,
+          "forbidden_modules_loaded": [],
+          "isolation_passed": true,
+          "published_trajectory_id": "appworld-accepted-solver-attempt-01",
+          "solved": true,
+          "termination": "model_declared_done",
+          "usage": {
+            "cache_hit_tokens": 0,
+            "cache_miss_tokens": 26026,
+            "completion_tokens": 415,
+            "prompt_tokens": 26026,
+            "reasoning_tokens": 0
+          },
+          "verification": {
+            "passed": true,
+            "physical_fts_shadow_tables_are_evidence_not_task_conditions": true,
+            "predicates": {
+              "frame-state": {
+                "mismatches": [],
+                "passed": true
+              },
+              "goal-account": {
+                "matches": 1,
+                "passed": true
+              },
+              "goal-contact": {
+                "matches": 1,
+                "passed": true
+              },
+              "native-database-integrity": {
+                "databases": {
+                  "admin": {
+                    "foreign_key_check": [],
+                    "integrity_check": [
+                      "ok"
+                    ],
+                    "passed": true
+                  },
+                  "amazon": {
+                    "foreign_key_check": [],
+                    "integrity_check": [
+                      "ok"
+                    ],
+                    "passed": true
+                  },
+                  "api_docs": {
+                    "foreign_key_check": [],
+                    "integrity_check": [
+                      "ok"
+                    ],
+                    "passed": true
+                  },
+                  "file_system": {
+                    "foreign_key_check": [],
+                    "integrity_check": [
+                      "ok"
+                    ],
+                    "passed": true
+                  },
+                  "gmail": {
+                    "foreign_key_check": [],
+                    "integrity_check": [
+                      "ok"
+                    ],
+                    "passed": true
+                  },
+                  "phone": {
+                    "foreign_key_check": [],
+                    "integrity_check": [
+                      "ok"
+                    ],
+                    "passed": true
+                  },
+                  "simple_note": {
+                    "foreign_key_check": [],
+                    "integrity_check": [
+                      "ok"
+                    ],
+                    "passed": true
+                  },
+                  "splitwise": {
+                    "foreign_key_check": [],
+                    "integrity_check": [
+                      "ok"
+                    ],
+                    "passed": true
+                  },
+                  "spotify": {
+                    "foreign_key_check": [],
+                    "integrity_check": [
+                      "ok"
+                    ],
+                    "passed": true
+                  },
+                  "supervisor": {
+                    "foreign_key_check": [],
+                    "integrity_check": [
+                      "ok"
+                    ],
+                    "passed": true
+                  },
+                  "todoist": {
+                    "foreign_key_check": [],
+                    "integrity_check": [
+                      "ok"
+                    ],
+                    "passed": true
+                  },
+                  "venmo": {
+                    "foreign_key_check": [],
+                    "integrity_check": [
+                      "ok"
+                    ],
+                    "passed": true
+                  }
+                },
+                "passed": true
+              },
+              "native-fts-consistency": {
+                "actual": [
+                  {
+                    "id": 2207,
+                    "saved_search_text": "alice smith alice.smith@example.com 5559876543"
+                  }
+                ],
+                "expected": "alice smith alice.smith@example.com 5559876543",
+                "passed": true
+              }
+            }
+          },
+          "worker_returncode": 0,
+          "worker_status": "completed"
+        },
+        {
+          "attempt_id": "attempt-02",
+          "completed": true,
+          "estimated_cost_usd_off_peak": 0.017503728000000003,
+          "forbidden_modules_loaded": [],
+          "isolation_passed": true,
+          "published_trajectory_id": "appworld-accepted-solver-attempt-02",
+          "solved": true,
+          "termination": "action_budget_exhausted",
+          "usage": {
+            "cache_hit_tokens": 384,
+            "cache_miss_tokens": 24588,
+            "completion_tokens": 640,
+            "prompt_tokens": 24972,
+            "reasoning_tokens": 0
+          },
+          "verification": {
+            "passed": true,
+            "physical_fts_shadow_tables_are_evidence_not_task_conditions": true,
+            "predicates": {
+              "frame-state": {
+                "mismatches": [],
+                "passed": true
+              },
+              "goal-account": {
+                "matches": 1,
+                "passed": true
+              },
+              "goal-contact": {
+                "matches": 1,
+                "passed": true
+              },
+              "native-database-integrity": {
+                "databases": {
+                  "admin": {
+                    "foreign_key_check": [],
+                    "integrity_check": [
+                      "ok"
+                    ],
+                    "passed": true
+                  },
+                  "amazon": {
+                    "foreign_key_check": [],
+                    "integrity_check": [
+                      "ok"
+                    ],
+                    "passed": true
+                  },
+                  "api_docs": {
+                    "foreign_key_check": [],
+                    "integrity_check": [
+                      "ok"
+                    ],
+                    "passed": true
+                  },
+                  "file_system": {
+                    "foreign_key_check": [],
+                    "integrity_check": [
+                      "ok"
+                    ],
+                    "passed": true
+                  },
+                  "gmail": {
+                    "foreign_key_check": [],
+                    "integrity_check": [
+                      "ok"
+                    ],
+                    "passed": true
+                  },
+                  "phone": {
+                    "foreign_key_check": [],
+                    "integrity_check": [
+                      "ok"
+                    ],
+                    "passed": true
+                  },
+                  "simple_note": {
+                    "foreign_key_check": [],
+                    "integrity_check": [
+                      "ok"
+                    ],
+                    "passed": true
+                  },
+                  "splitwise": {
+                    "foreign_key_check": [],
+                    "integrity_check": [
+                      "ok"
+                    ],
+                    "passed": true
+                  },
+                  "spotify": {
+                    "foreign_key_check": [],
+                    "integrity_check": [
+                      "ok"
+                    ],
+                    "passed": true
+                  },
+                  "supervisor": {
+                    "foreign_key_check": [],
+                    "integrity_check": [
+                      "ok"
+                    ],
+                    "passed": true
+                  },
+                  "todoist": {
+                    "foreign_key_check": [],
+                    "integrity_check": [
+                      "ok"
+                    ],
+                    "passed": true
+                  },
+                  "venmo": {
+                    "foreign_key_check": [],
+                    "integrity_check": [
+                      "ok"
+                    ],
+                    "passed": true
+                  }
+                },
+                "passed": true
+              },
+              "native-fts-consistency": {
+                "actual": [
+                  {
+                    "id": 2207,
+                    "saved_search_text": "alice smith alice.smith@example.com 5559876543"
+                  }
+                ],
+                "expected": "alice smith alice.smith@example.com 5559876543",
+                "passed": true
+              }
+            }
+          },
+          "worker_returncode": 0,
+          "worker_status": "completed"
+        },
+        {
+          "attempt_id": "attempt-03",
+          "completed": true,
+          "estimated_cost_usd_off_peak": 0.015788652,
+          "forbidden_modules_loaded": [],
+          "isolation_passed": true,
+          "published_trajectory_id": "appworld-accepted-solver-attempt-03",
+          "solved": true,
+          "termination": "model_declared_done",
+          "usage": {
+            "cache_hit_tokens": 3456,
+            "cache_miss_tokens": 22565,
+            "completion_tokens": 414,
+            "prompt_tokens": 26021,
+            "reasoning_tokens": 0
+          },
+          "verification": {
+            "passed": true,
+            "physical_fts_shadow_tables_are_evidence_not_task_conditions": true,
+            "predicates": {
+              "frame-state": {
+                "mismatches": [],
+                "passed": true
+              },
+              "goal-account": {
+                "matches": 1,
+                "passed": true
+              },
+              "goal-contact": {
+                "matches": 1,
+                "passed": true
+              },
+              "native-database-integrity": {
+                "databases": {
+                  "admin": {
+                    "foreign_key_check": [],
+                    "integrity_check": [
+                      "ok"
+                    ],
+                    "passed": true
+                  },
+                  "amazon": {
+                    "foreign_key_check": [],
+                    "integrity_check": [
+                      "ok"
+                    ],
+                    "passed": true
+                  },
+                  "api_docs": {
+                    "foreign_key_check": [],
+                    "integrity_check": [
+                      "ok"
+                    ],
+                    "passed": true
+                  },
+                  "file_system": {
+                    "foreign_key_check": [],
+                    "integrity_check": [
+                      "ok"
+                    ],
+                    "passed": true
+                  },
+                  "gmail": {
+                    "foreign_key_check": [],
+                    "integrity_check": [
+                      "ok"
+                    ],
+                    "passed": true
+                  },
+                  "phone": {
+                    "foreign_key_check": [],
+                    "integrity_check": [
+                      "ok"
+                    ],
+                    "passed": true
+                  },
+                  "simple_note": {
+                    "foreign_key_check": [],
+                    "integrity_check": [
+                      "ok"
+                    ],
+                    "passed": true
+                  },
+                  "splitwise": {
+                    "foreign_key_check": [],
+                    "integrity_check": [
+                      "ok"
+                    ],
+                    "passed": true
+                  },
+                  "spotify": {
+                    "foreign_key_check": [],
+                    "integrity_check": [
+                      "ok"
+                    ],
+                    "passed": true
+                  },
+                  "supervisor": {
+                    "foreign_key_check": [],
+                    "integrity_check": [
+                      "ok"
+                    ],
+                    "passed": true
+                  },
+                  "todoist": {
+                    "foreign_key_check": [],
+                    "integrity_check": [
+                      "ok"
+                    ],
+                    "passed": true
+                  },
+                  "venmo": {
+                    "foreign_key_check": [],
+                    "integrity_check": [
+                      "ok"
+                    ],
+                    "passed": true
+                  }
+                },
+                "passed": true
+              },
+              "native-fts-consistency": {
+                "actual": [
+                  {
+                    "id": 2207,
+                    "saved_search_text": "alice smith alice.smith@example.com 5559876543"
+                  }
+                ],
+                "expected": "alice smith alice.smith@example.com 5559876543",
+                "passed": true
+              }
+            }
+          },
+          "worker_returncode": 0,
+          "worker_status": "completed"
+        },
+        {
+          "attempt_id": "attempt-04",
+          "completed": true,
+          "estimated_cost_usd_off_peak": 0.015793932,
+          "forbidden_modules_loaded": [],
+          "isolation_passed": true,
+          "published_trajectory_id": "appworld-accepted-solver-attempt-04",
+          "solved": true,
+          "termination": "model_declared_done",
+          "usage": {
+            "cache_hit_tokens": 3456,
+            "cache_miss_tokens": 22570,
+            "completion_tokens": 415,
+            "prompt_tokens": 26026,
+            "reasoning_tokens": 0
+          },
+          "verification": {
+            "passed": true,
+            "physical_fts_shadow_tables_are_evidence_not_task_conditions": true,
+            "predicates": {
+              "frame-state": {
+                "mismatches": [],
+                "passed": true
+              },
+              "goal-account": {
+                "matches": 1,
+                "passed": true
+              },
+              "goal-contact": {
+                "matches": 1,
+                "passed": true
+              },
+              "native-database-integrity": {
+                "databases": {
+                  "admin": {
+                    "foreign_key_check": [],
+                    "integrity_check": [
+                      "ok"
+                    ],
+                    "passed": true
+                  },
+                  "amazon": {
+                    "foreign_key_check": [],
+                    "integrity_check": [
+                      "ok"
+                    ],
+                    "passed": true
+                  },
+                  "api_docs": {
+                    "foreign_key_check": [],
+                    "integrity_check": [
+                      "ok"
+                    ],
+                    "passed": true
+                  },
+                  "file_system": {
+                    "foreign_key_check": [],
+                    "integrity_check": [
+                      "ok"
+                    ],
+                    "passed": true
+                  },
+                  "gmail": {
+                    "foreign_key_check": [],
+                    "integrity_check": [
+                      "ok"
+                    ],
+                    "passed": true
+                  },
+                  "phone": {
+                    "foreign_key_check": [],
+                    "integrity_check": [
+                      "ok"
+                    ],
+                    "passed": true
+                  },
+                  "simple_note": {
+                    "foreign_key_check": [],
+                    "integrity_check": [
+                      "ok"
+                    ],
+                    "passed": true
+                  },
+                  "splitwise": {
+                    "foreign_key_check": [],
+                    "integrity_check": [
+                      "ok"
+                    ],
+                    "passed": true
+                  },
+                  "spotify": {
+                    "foreign_key_check": [],
+                    "integrity_check": [
+                      "ok"
+                    ],
+                    "passed": true
+                  },
+                  "supervisor": {
+                    "foreign_key_check": [],
+                    "integrity_check": [
+                      "ok"
+                    ],
+                    "passed": true
+                  },
+                  "todoist": {
+                    "foreign_key_check": [],
+                    "integrity_check": [
+                      "ok"
+                    ],
+                    "passed": true
+                  },
+                  "venmo": {
+                    "foreign_key_check": [],
+                    "integrity_check": [
+                      "ok"
+                    ],
+                    "passed": true
+                  }
+                },
+                "passed": true
+              },
+              "native-fts-consistency": {
+                "actual": [
+                  {
+                    "id": 2207,
+                    "saved_search_text": "alice smith alice.smith@example.com 5559876543"
+                  }
+                ],
+                "expected": "alice smith alice.smith@example.com 5559876543",
+                "passed": true
+              }
+            }
+          },
+          "worker_returncode": 0,
+          "worker_status": "completed"
+        },
+        {
+          "attempt_id": "attempt-05",
+          "completed": true,
+          "estimated_cost_usd_off_peak": 0.015783372,
+          "forbidden_modules_loaded": [],
+          "isolation_passed": true,
+          "published_trajectory_id": "appworld-accepted-solver-attempt-05",
+          "solved": true,
+          "termination": "model_declared_done",
+          "usage": {
+            "cache_hit_tokens": 3456,
+            "cache_miss_tokens": 22560,
+            "completion_tokens": 413,
+            "prompt_tokens": 26016,
+            "reasoning_tokens": 0
+          },
+          "verification": {
+            "passed": true,
+            "physical_fts_shadow_tables_are_evidence_not_task_conditions": true,
+            "predicates": {
+              "frame-state": {
+                "mismatches": [],
+                "passed": true
+              },
+              "goal-account": {
+                "matches": 1,
+                "passed": true
+              },
+              "goal-contact": {
+                "matches": 1,
+                "passed": true
+              },
+              "native-database-integrity": {
+                "databases": {
+                  "admin": {
+                    "foreign_key_check": [],
+                    "integrity_check": [
+                      "ok"
+                    ],
+                    "passed": true
+                  },
+                  "amazon": {
+                    "foreign_key_check": [],
+                    "integrity_check": [
+                      "ok"
+                    ],
+                    "passed": true
+                  },
+                  "api_docs": {
+                    "foreign_key_check": [],
+                    "integrity_check": [
+                      "ok"
+                    ],
+                    "passed": true
+                  },
+                  "file_system": {
+                    "foreign_key_check": [],
+                    "integrity_check": [
+                      "ok"
+                    ],
+                    "passed": true
+                  },
+                  "gmail": {
+                    "foreign_key_check": [],
+                    "integrity_check": [
+                      "ok"
+                    ],
+                    "passed": true
+                  },
+                  "phone": {
+                    "foreign_key_check": [],
+                    "integrity_check": [
+                      "ok"
+                    ],
+                    "passed": true
+                  },
+                  "simple_note": {
+                    "foreign_key_check": [],
+                    "integrity_check": [
+                      "ok"
+                    ],
+                    "passed": true
+                  },
+                  "splitwise": {
+                    "foreign_key_check": [],
+                    "integrity_check": [
+                      "ok"
+                    ],
+                    "passed": true
+                  },
+                  "spotify": {
+                    "foreign_key_check": [],
+                    "integrity_check": [
+                      "ok"
+                    ],
+                    "passed": true
+                  },
+                  "supervisor": {
+                    "foreign_key_check": [],
+                    "integrity_check": [
+                      "ok"
+                    ],
+                    "passed": true
+                  },
+                  "todoist": {
+                    "foreign_key_check": [],
+                    "integrity_check": [
+                      "ok"
+                    ],
+                    "passed": true
+                  },
+                  "venmo": {
+                    "foreign_key_check": [],
+                    "integrity_check": [
+                      "ok"
+                    ],
+                    "passed": true
+                  }
+                },
+                "passed": true
+              },
+              "native-fts-consistency": {
+                "actual": [
+                  {
+                    "id": 2207,
+                    "saved_search_text": "alice smith alice.smith@example.com 5559876543"
+                  }
+                ],
+                "expected": "alice smith alice.smith@example.com 5559876543",
+                "passed": true
+              }
+            }
+          },
+          "worker_returncode": 0,
+          "worker_status": "completed"
+        },
+        {
+          "attempt_id": "attempt-06",
+          "completed": true,
+          "estimated_cost_usd_off_peak": 0.015809772,
+          "forbidden_modules_loaded": [],
+          "isolation_passed": true,
+          "published_trajectory_id": "appworld-accepted-solver-attempt-06",
+          "solved": true,
+          "termination": "model_declared_done",
+          "usage": {
+            "cache_hit_tokens": 3456,
+            "cache_miss_tokens": 22585,
+            "completion_tokens": 418,
+            "prompt_tokens": 26041,
+            "reasoning_tokens": 0
+          },
+          "verification": {
+            "passed": true,
+            "physical_fts_shadow_tables_are_evidence_not_task_conditions": true,
+            "predicates": {
+              "frame-state": {
+                "mismatches": [],
+                "passed": true
+              },
+              "goal-account": {
+                "matches": 1,
+                "passed": true
+              },
+              "goal-contact": {
+                "matches": 1,
+                "passed": true
+              },
+              "native-database-integrity": {
+                "databases": {
+                  "admin": {
+                    "foreign_key_check": [],
+                    "integrity_check": [
+                      "ok"
+                    ],
+                    "passed": true
+                  },
+                  "amazon": {
+                    "foreign_key_check": [],
+                    "integrity_check": [
+                      "ok"
+                    ],
+                    "passed": true
+                  },
+                  "api_docs": {
+                    "foreign_key_check": [],
+                    "integrity_check": [
+                      "ok"
+                    ],
+                    "passed": true
+                  },
+                  "file_system": {
+                    "foreign_key_check": [],
+                    "integrity_check": [
+                      "ok"
+                    ],
+                    "passed": true
+                  },
+                  "gmail": {
+                    "foreign_key_check": [],
+                    "integrity_check": [
+                      "ok"
+                    ],
+                    "passed": true
+                  },
+                  "phone": {
+                    "foreign_key_check": [],
+                    "integrity_check": [
+                      "ok"
+                    ],
+                    "passed": true
+                  },
+                  "simple_note": {
+                    "foreign_key_check": [],
+                    "integrity_check": [
+                      "ok"
+                    ],
+                    "passed": true
+                  },
+                  "splitwise": {
+                    "foreign_key_check": [],
+                    "integrity_check": [
+                      "ok"
+                    ],
+                    "passed": true
+                  },
+                  "spotify": {
+                    "foreign_key_check": [],
+                    "integrity_check": [
+                      "ok"
+                    ],
+                    "passed": true
+                  },
+                  "supervisor": {
+                    "foreign_key_check": [],
+                    "integrity_check": [
+                      "ok"
+                    ],
+                    "passed": true
+                  },
+                  "todoist": {
+                    "foreign_key_check": [],
+                    "integrity_check": [
+                      "ok"
+                    ],
+                    "passed": true
+                  },
+                  "venmo": {
+                    "foreign_key_check": [],
+                    "integrity_check": [
+                      "ok"
+                    ],
+                    "passed": true
+                  }
+                },
+                "passed": true
+              },
+              "native-fts-consistency": {
+                "actual": [
+                  {
+                    "id": 2207,
+                    "saved_search_text": "alice smith alice.smith@example.com 5559876543"
+                  }
+                ],
+                "expected": "alice smith alice.smith@example.com 5559876543",
+                "passed": true
+              }
+            }
+          },
+          "worker_returncode": 0,
+          "worker_status": "completed"
+        },
+        {
+          "attempt_id": "attempt-07",
+          "completed": true,
+          "estimated_cost_usd_off_peak": 0.015811752,
+          "forbidden_modules_loaded": [],
+          "isolation_passed": true,
+          "published_trajectory_id": "appworld-accepted-solver-attempt-07",
+          "solved": true,
+          "termination": "model_declared_done",
+          "usage": {
+            "cache_hit_tokens": 3456,
+            "cache_miss_tokens": 22570,
+            "completion_tokens": 424,
+            "prompt_tokens": 26026,
+            "reasoning_tokens": 0
+          },
+          "verification": {
+            "passed": true,
+            "physical_fts_shadow_tables_are_evidence_not_task_conditions": true,
+            "predicates": {
+              "frame-state": {
+                "mismatches": [],
+                "passed": true
+              },
+              "goal-account": {
+                "matches": 1,
+                "passed": true
+              },
+              "goal-contact": {
+                "matches": 1,
+                "passed": true
+              },
+              "native-database-integrity": {
+                "databases": {
+                  "admin": {
+                    "foreign_key_check": [],
+                    "integrity_check": [
+                      "ok"
+                    ],
+                    "passed": true
+                  },
+                  "amazon": {
+                    "foreign_key_check": [],
+                    "integrity_check": [
+                      "ok"
+                    ],
+                    "passed": true
+                  },
+                  "api_docs": {
+                    "foreign_key_check": [],
+                    "integrity_check": [
+                      "ok"
+                    ],
+                    "passed": true
+                  },
+                  "file_system": {
+                    "foreign_key_check": [],
+                    "integrity_check": [
+                      "ok"
+                    ],
+                    "passed": true
+                  },
+                  "gmail": {
+                    "foreign_key_check": [],
+                    "integrity_check": [
+                      "ok"
+                    ],
+                    "passed": true
+                  },
+                  "phone": {
+                    "foreign_key_check": [],
+                    "integrity_check": [
+                      "ok"
+                    ],
+                    "passed": true
+                  },
+                  "simple_note": {
+                    "foreign_key_check": [],
+                    "integrity_check": [
+                      "ok"
+                    ],
+                    "passed": true
+                  },
+                  "splitwise": {
+                    "foreign_key_check": [],
+                    "integrity_check": [
+                      "ok"
+                    ],
+                    "passed": true
+                  },
+                  "spotify": {
+                    "foreign_key_check": [],
+                    "integrity_check": [
+                      "ok"
+                    ],
+                    "passed": true
+                  },
+                  "supervisor": {
+                    "foreign_key_check": [],
+                    "integrity_check": [
+                      "ok"
+                    ],
+                    "passed": true
+                  },
+                  "todoist": {
+                    "foreign_key_check": [],
+                    "integrity_check": [
+                      "ok"
+                    ],
+                    "passed": true
+                  },
+                  "venmo": {
+                    "foreign_key_check": [],
+                    "integrity_check": [
+                      "ok"
+                    ],
+                    "passed": true
+                  }
+                },
+                "passed": true
+              },
+              "native-fts-consistency": {
+                "actual": [
+                  {
+                    "id": 2207,
+                    "saved_search_text": "alice smith alice.smith@example.com 5559876543"
+                  }
+                ],
+                "expected": "alice smith alice.smith@example.com 5559876543",
+                "passed": true
+              }
+            }
+          },
+          "worker_returncode": 0,
+          "worker_status": "completed"
+        },
+        {
+          "attempt_id": "attempt-08",
+          "completed": true,
+          "estimated_cost_usd_off_peak": 0.015810432,
+          "forbidden_modules_loaded": [],
+          "isolation_passed": true,
+          "published_trajectory_id": "appworld-accepted-solver-attempt-08",
+          "solved": true,
+          "termination": "model_declared_done",
+          "usage": {
+            "cache_hit_tokens": 3456,
+            "cache_miss_tokens": 22565,
+            "completion_tokens": 425,
+            "prompt_tokens": 26021,
+            "reasoning_tokens": 0
+          },
+          "verification": {
+            "passed": true,
+            "physical_fts_shadow_tables_are_evidence_not_task_conditions": true,
+            "predicates": {
+              "frame-state": {
+                "mismatches": [],
+                "passed": true
+              },
+              "goal-account": {
+                "matches": 1,
+                "passed": true
+              },
+              "goal-contact": {
+                "matches": 1,
+                "passed": true
+              },
+              "native-database-integrity": {
+                "databases": {
+                  "admin": {
+                    "foreign_key_check": [],
+                    "integrity_check": [
+                      "ok"
+                    ],
+                    "passed": true
+                  },
+                  "amazon": {
+                    "foreign_key_check": [],
+                    "integrity_check": [
+                      "ok"
+                    ],
+                    "passed": true
+                  },
+                  "api_docs": {
+                    "foreign_key_check": [],
+                    "integrity_check": [
+                      "ok"
+                    ],
+                    "passed": true
+                  },
+                  "file_system": {
+                    "foreign_key_check": [],
+                    "integrity_check": [
+                      "ok"
+                    ],
+                    "passed": true
+                  },
+                  "gmail": {
+                    "foreign_key_check": [],
+                    "integrity_check": [
+                      "ok"
+                    ],
+                    "passed": true
+                  },
+                  "phone": {
+                    "foreign_key_check": [],
+                    "integrity_check": [
+                      "ok"
+                    ],
+                    "passed": true
+                  },
+                  "simple_note": {
+                    "foreign_key_check": [],
+                    "integrity_check": [
+                      "ok"
+                    ],
+                    "passed": true
+                  },
+                  "splitwise": {
+                    "foreign_key_check": [],
+                    "integrity_check": [
+                      "ok"
+                    ],
+                    "passed": true
+                  },
+                  "spotify": {
+                    "foreign_key_check": [],
+                    "integrity_check": [
+                      "ok"
+                    ],
+                    "passed": true
+                  },
+                  "supervisor": {
+                    "foreign_key_check": [],
+                    "integrity_check": [
+                      "ok"
+                    ],
+                    "passed": true
+                  },
+                  "todoist": {
+                    "foreign_key_check": [],
+                    "integrity_check": [
+                      "ok"
+                    ],
+                    "passed": true
+                  },
+                  "venmo": {
+                    "foreign_key_check": [],
+                    "integrity_check": [
+                      "ok"
+                    ],
+                    "passed": true
+                  }
+                },
+                "passed": true
+              },
+              "native-fts-consistency": {
+                "actual": [
+                  {
+                    "id": 2207,
+                    "saved_search_text": "alice smith alice.smith@example.com 5559876543"
+                  }
+                ],
+                "expected": "alice smith alice.smith@example.com 5559876543",
+                "passed": true
+              }
+            }
+          },
+          "worker_returncode": 0,
+          "worker_status": "completed"
+        }
+      ],
+      "completed_attempts": 8,
+      "estimated_cost_usd_off_peak": 0.13030049999999999,
+      "requested_attempts": 8,
+      "solve_rate": 1.0,
+      "solved_attempts": 8,
+      "usage": {
+        "cache_hit_tokens": 21120,
+        "cache_miss_tokens": 186029,
+        "completion_tokens": 3564,
+        "prompt_tokens": 207149,
+        "reasoning_tokens": 0
+      },
+      "useful_rl_solve_rate_band": [
+        0.125,
+        0.875
+      ]
+    },
+    "solver_calibrated_tasks": 1,
+    "usage": {
+      "instruction_realization": {
+        "cache_hit_tokens": 0,
+        "cache_miss_tokens": 302,
+        "completion_tokens": 333,
+        "prompt_tokens": 302,
+        "reasoning_tokens": 0
+      },
+      "solver": {
+        "cache_hit_tokens": 21120,
+        "cache_miss_tokens": 186029,
+        "completion_tokens": 3564,
+        "prompt_tokens": 207149,
+        "reasoning_tokens": 0
+      }
+    },
+    "verified_reachable_tasks": 1
+  },
+  "native_gate_passed": true,
+  "redactions": {
+    "fields": [
+      "access_token",
+      "authorization",
+      "password",
+      "reset_code",
+      "verification_code"
+    ],
+    "reason": "Synthetic task credentials were replaced consistently; task semantics and control flow are unchanged."
+  },
+  "schema_version": 1,
+  "semantic_commit": "8ffac5d7ab082f764e5191933614b8140d2a4581be15d329ed4f761fa90197d2",
+  "source_attempt": "appworld-accept-seed-17-v2",
+  "task_id": "appworld-phone-account-contact-seed-17"
+}

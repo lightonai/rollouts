@@ -1,0 +1,14 @@
+{
+  "failed_action_signatures": 1,
+  "failure_count": 1,
+  "failures": [
+    {
+      "action_sha256": "58817c7bda966e63a2092a2ca7754ca15781c70410be89d241670acc810465f1",
+      "api": "gmail.login",
+      "attempt": 1,
+      "class": "missing_state_or_precondition",
+      "episode": 1,
+      "error_sha256": "1c299562d877bbfc2548ea97176b2053736019b340ab89c975a6b95e0d3ed7de"
+    }
+  ]
+}

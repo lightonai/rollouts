@@ -1,0 +1,23 @@
+{
+  "attempt_id": "appworld-strong-admission-seed-17-v2",
+  "environment": "AppWorld",
+  "execution_classification": "executed",
+  "approach": "fresh replay, generated counterfactuals, alternate-route acceptance, hidden-verifier isolation, and witness-hidden solver calibration",
+  "actual_execution": {
+    "native_gate_passed": true,
+    "solver_attempts_completed": 8,
+    "solver_attempts_solved": 8
+  },
+  "outcome": {
+    "accepted_task_count": 1,
+    "accepted_training_population": false,
+    "strongest_limitation": "The only admitted task was solved in every solver attempt, so admission did not establish useful difficulty."
+  },
+  "trajectory_inclusion": "included_as_normalized_public_records",
+  "trajectory_locations": [
+    "trajectories/appworld-accepted-task/source-trajectory.jsonl",
+    "trajectories/appworld-accepted-task/validation-trajectories.jsonl",
+    "trajectories/appworld-accepted-task/solver-trajectories.jsonl"
+  ],
+  "trajectory_note": "The published records preserve complete public action and result sequences, database digests, final outputs, and verifier outcomes. Synthetic password and access-token values are consistently redacted. AppWorld database files are not distributed."
+}

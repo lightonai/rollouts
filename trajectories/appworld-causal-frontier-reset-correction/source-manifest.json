@@ -1,0 +1,74 @@
+{
+  "no_execute_worker_audit": {
+    "actionable_api_count": 463,
+    "actionable_sha256": "e5d4f1f2eee573fc1ac05d8ec25165b044f7ced46d9b93f89f64c04280970280",
+    "documented_api_count": 473,
+    "documented_input_count": 1550,
+    "documented_output_count": 1821,
+    "forbidden_modules_loaded": [],
+    "hardcoded_public_route_literals": [],
+    "hosted_model_calls": 0,
+    "image_id": "sha256:81bf89b1f71665272615118d99b39ff9c0ba133b26ee5c40f41c5d83dd3f6769",
+    "native_calls": 0,
+    "status": "no_execute_audit_passed"
+  },
+  "official_base": {
+    "bundle_deleted_before_artifact": true,
+    "database_count": 12,
+    "database_manifest_sha256": "22db91b4544ccc2dc22a5abc92a7c53c8ee925f991f75f22922353a829fce7d6",
+    "encrypted_bundle_bytes": 34908601,
+    "encrypted_bundle_sha256": "c9299e6cafe92bce4592a3c117c047c973d1554a667c21dd81537e78ab2f532e",
+    "fresh_world_sha256": "a347a2f28c83f770ffee39b6b5a5017692493c6831acb038ea3a75a82432c51a",
+    "non_base_member_content_opened": false,
+    "official_data_version": "0.2.0",
+    "official_url": "https://s3.us-west-2.amazonaws.com/appworld.dev/data-0.2.0.bundle"
+  },
+  "reset_correction": {
+    "final_runtime_cache_key_absent": true,
+    "reset_function_source_locations": [
+      "appworld.apps.lib.models.db.CachedDBHandler.reset",
+      "appworld.apps.lib.models.db.ModelHashHandler.reset"
+    ],
+    "reset_invariant_names": [
+      "exact_runtime_cache_reset",
+      "exact_runtime_model_hash_reset",
+      "runtime_cache_key_absent_before_reload",
+      "twelve_sqlite_databases",
+      "sqlite_integrity_ok",
+      "frozen_base_world_identity",
+      "fixed_datetime",
+      "fixed_random_seed"
+    ],
+    "reset_smoke_seed": 211
+  },
+  "source": {
+    "appworld_revision": "a072b7a86e7c1d5b1d7175659d750ebb9b79f10a",
+    "contract_sha256": "9a51e790a9b5f84625ee2832257581f1b7bcc716ede2bf4b2a3372d6d16687fe",
+    "frozen_contract_revision": "ae322cb04f2e8153ed78475b3c64ff73f1500c84",
+    "hosted_transport_absent": true,
+    "reset_function_source_locations": [
+      "appworld.apps.lib.models.db.CachedDBHandler.reset",
+      "appworld.apps.lib.models.db.ModelHashHandler.reset"
+    ],
+    "reset_invariant_names": [
+      "exact_runtime_cache_reset",
+      "exact_runtime_model_hash_reset",
+      "runtime_cache_key_absent_before_reload",
+      "twelve_sqlite_databases",
+      "sqlite_integrity_ok",
+      "frozen_base_world_identity",
+      "fixed_datetime",
+      "fixed_random_seed"
+    ],
+    "reset_smoke_seed": 211,
+    "root_revision": "ae322cb04f2e8153ed78475b3c64ff73f1500c84",
+    "runner_files": {
+      "Dockerfile.causal-frontier-v2": "b7d8cb844c969c340d115177e69b23abd9643e10ae6b0f408d26edaaf1dda910",
+      "causal_frontier_v2_core.py": "caf71f55fafe8f5b03e9d2a1f60041a563761f4edb0d1c48245eabf1c78da46c",
+      "causal_frontier_v2_run.py": "73e95812c394a9f7d4c26da789f46d68e5357a2e7bb51be6d0075f2a90a9ab83",
+      "causal_frontier_v2_selftest.py": "24feb839765f8a1295a0da871913077838ead9ebfb4903519b6ca1a1183039a5",
+      "causal_frontier_v2_worker.py": "8c4d75648f3c12c232bce7c2ec082ba297f98c146ee3fd22cc9d77fef7704583",
+      "ordering_core.py": "fa84919dd8e9a0a7cb4a9761e2b836b3d8d740a3435b66272fc1060c036a2fd3"
+    }
+  }
+}

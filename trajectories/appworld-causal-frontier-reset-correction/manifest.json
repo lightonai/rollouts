@@ -1,0 +1,189 @@
+{
+  "artifact": "appworld-causal-frontier-reset-correction-publication",
+  "declared_bytes": 147901,
+  "file_count": 45,
+  "files": {
+    "metrics.json": {
+      "bytes": 5907,
+      "sha256": "5a091b1e9d48bb330d202784ff44b1b4db3cecb83c7ed438c63e8047bd5105e2"
+    },
+    "reset-smoke.json": {
+      "bytes": 4152,
+      "sha256": "f9050b7c95497cdec77d8c596eddcf2faf3c2cc5822a2fe03f3da328aacc5c3a"
+    },
+    "seeds/149/baseline/chain-replay.jsonl": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "seeds/149/baseline/edge-checks.jsonl": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "seeds/149/baseline/effects.jsonl": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "seeds/149/baseline/learned-preconditions.json": {
+      "bytes": 7197,
+      "sha256": "4e11682ed9804e818b9b6290b6d2ac76f78d60c6b45e6fd3dc1419a395eb429e"
+    },
+    "seeds/149/baseline/selected-chain.json": {
+      "bytes": 279,
+      "sha256": "fc89e1f61a95c12680a71557d11bc8f39f4d2030ba7e63a55ba7a131cf519f07"
+    },
+    "seeds/149/baseline/summary.json": {
+      "bytes": 601,
+      "sha256": "3f6f355cfc44c621282b454bc638da21e0938611e619d2ac5a5801ae0b0b3a17"
+    },
+    "seeds/149/baseline/trace.jsonl": {
+      "bytes": 21537,
+      "sha256": "1bc54e518d82bc1a516ce429cf3442d7dd9c4036de4c23a657a21739e4cca7c3"
+    },
+    "seeds/149/causal/chain-replay.jsonl": {
+      "bytes": 5809,
+      "sha256": "6bf51d310013275bd5139a5cf9a704d5227c6da265644a27b1a752ecc92dc828"
+    },
+    "seeds/149/causal/edge-checks.jsonl": {
+      "bytes": 321,
+      "sha256": "01b997754889afe0ccc64243fc37673e1840d3b6e70246b0f699fe183c604af8"
+    },
+    "seeds/149/causal/effects.jsonl": {
+      "bytes": 965,
+      "sha256": "f698d61e2b153cab36bda711d6c9b28cd85d3e52b6686eb650eae38793f806dc"
+    },
+    "seeds/149/causal/learned-preconditions.json": {
+      "bytes": 387,
+      "sha256": "de1f4cc7bc246d774eee7da997bf2619877667fc5f4064de11107ca425a2f588"
+    },
+    "seeds/149/causal/selected-chain.json": {
+      "bytes": 1009,
+      "sha256": "d07add39714bd915cb70b8eaf4cc555371800cc1c7b5e38911d33abcc422a6db"
+    },
+    "seeds/149/causal/summary.json": {
+      "bytes": 660,
+      "sha256": "6268118d8a52de45535662710537b0e1e79778b4bdf3dad8c9750670ecc7440a"
+    },
+    "seeds/149/causal/trace.jsonl": {
+      "bytes": 6890,
+      "sha256": "8c4c6f87c72aa76fe0b8c3ed145976af106b09005473f05de59d75f486b615be"
+    },
+    "seeds/151/baseline/chain-replay.jsonl": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "seeds/151/baseline/edge-checks.jsonl": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "seeds/151/baseline/effects.jsonl": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "seeds/151/baseline/learned-preconditions.json": {
+      "bytes": 7195,
+      "sha256": "122c3ea419cf38e25673da04bbdc11d4377967641a74bf6ae319901e53f2e196"
+    },
+    "seeds/151/baseline/selected-chain.json": {
+      "bytes": 279,
+      "sha256": "fc89e1f61a95c12680a71557d11bc8f39f4d2030ba7e63a55ba7a131cf519f07"
+    },
+    "seeds/151/baseline/summary.json": {
+      "bytes": 601,
+      "sha256": "a1548931d21d5fd6c89f475001ccd4f12b97e8e062ba8962c2ce3812deaccee7"
+    },
+    "seeds/151/baseline/trace.jsonl": {
+      "bytes": 21723,
+      "sha256": "bbf1203d672cec2c4b853528c65ad2b48d95556df0f3f34fe61ba675bce34ef3"
+    },
+    "seeds/151/causal/chain-replay.jsonl": {
+      "bytes": 5809,
+      "sha256": "a1d89c349fc34c2162326dc61aaec1293cb0ad145c2d0500c7cabcd9c520d706"
+    },
+    "seeds/151/causal/edge-checks.jsonl": {
+      "bytes": 321,
+      "sha256": "01b997754889afe0ccc64243fc37673e1840d3b6e70246b0f699fe183c604af8"
+    },
+    "seeds/151/causal/effects.jsonl": {
+      "bytes": 965,
+      "sha256": "f698d61e2b153cab36bda711d6c9b28cd85d3e52b6686eb650eae38793f806dc"
+    },
+    "seeds/151/causal/learned-preconditions.json": {
+      "bytes": 387,
+      "sha256": "d2d5a13e4f4790c74ecda4ac1b354bdf91d6dc51e75ab0577974e88f69aaed56"
+    },
+    "seeds/151/causal/selected-chain.json": {
+      "bytes": 1009,
+      "sha256": "d07add39714bd915cb70b8eaf4cc555371800cc1c7b5e38911d33abcc422a6db"
+    },
+    "seeds/151/causal/summary.json": {
+      "bytes": 660,
+      "sha256": "cf73ece45e193247fea60e8f033c09ca9277b1b27527cec0c4d91f713f571fbd"
+    },
+    "seeds/151/causal/trace.jsonl": {
+      "bytes": 6890,
+      "sha256": "76445c259e3f268a19561401c8430842533668df91f25e25b740d46154b2a9d1"
+    },
+    "seeds/157/baseline/chain-replay.jsonl": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "seeds/157/baseline/edge-checks.jsonl": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "seeds/157/baseline/effects.jsonl": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "seeds/157/baseline/learned-preconditions.json": {
+      "bytes": 7833,
+      "sha256": "9ed8481a53e36326c4e15b159ba6365ed59c3f249d24ff3cf7c29bbfb9bc3bda"
+    },
+    "seeds/157/baseline/selected-chain.json": {
+      "bytes": 272,
+      "sha256": "d3803e0a03c0304ca3ebcc852afeba35fc416d4ebe2e277afde955d58118c863"
+    },
+    "seeds/157/baseline/summary.json": {
+      "bytes": 601,
+      "sha256": "32d83d440d16e0e553712e18f950a50fb7f3c793641eb7aa72871784f5e37f68"
+    },
+    "seeds/157/baseline/trace.jsonl": {
+      "bytes": 18382,
+      "sha256": "d4e0412e79f3fc74ba77643c618f179abbcd77e4daf09686ec84178bdb77d361"
+    },
+    "seeds/157/causal/chain-replay.jsonl": {
+      "bytes": 5809,
+      "sha256": "5d8cfd2a7da39a0e7db0c55dbc1386cdaa6d26f109d6e45bdee27544e04e6ee9"
+    },
+    "seeds/157/causal/edge-checks.jsonl": {
+      "bytes": 321,
+      "sha256": "01b997754889afe0ccc64243fc37673e1840d3b6e70246b0f699fe183c604af8"
+    },
+    "seeds/157/causal/effects.jsonl": {
+      "bytes": 965,
+      "sha256": "f698d61e2b153cab36bda711d6c9b28cd85d3e52b6686eb650eae38793f806dc"
+    },
+    "seeds/157/causal/learned-preconditions.json": {
+      "bytes": 387,
+      "sha256": "6a8e76ef267e05f3cf3ef936ed0a5e82834044eafe2918a6445c3d0c5cc7384d"
+    },
+    "seeds/157/causal/selected-chain.json": {
+      "bytes": 1009,
+      "sha256": "d07add39714bd915cb70b8eaf4cc555371800cc1c7b5e38911d33abcc422a6db"
+    },
+    "seeds/157/causal/summary.json": {
+      "bytes": 660,
+      "sha256": "3664a2b40f21bf3ba75fa68e5d1c836aa83888e5c36213e9a4fc5e5ed56d4823"
+    },
+    "seeds/157/causal/trace.jsonl": {
+      "bytes": 6890,
+      "sha256": "ce1d98a1e47a620baf71842d2d03cc843c1b242eb9f3c67527429e35a3836fba"
+    },
+    "source-manifest.json": {
+      "bytes": 3219,
+      "sha256": "37a26366f57aba7e706ae816058c72efd522a8d9c13e6b18444ec77a463a6e0b"
+    }
+  },
+  "publication_note": "The private frozen contract was excluded. All published executed trace, replay, edge-check, effect, summary, reset, metric, and source-audit records remain byte-identical to the archived artifact.",
+  "schema_version": 1
+}

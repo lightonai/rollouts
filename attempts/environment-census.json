@@ -1,0 +1,19 @@
+{
+  "record_type": "source_and_evidence_census",
+  "runtime_environments_executed": 0,
+  "environments_reviewed": [
+    "AppWorld",
+    "ToolSandbox",
+    "WebArena-Verified through BrowserGym",
+    "AndroidWorld",
+    "SWE-Gym"
+  ],
+  "result": {
+    "primary_environment": "AppWorld",
+    "preferred_preflight_candidate": "ToolSandbox",
+    "qualified_second_environment": null,
+    "task_population_produced": false,
+    "strongest_limitation": "No reviewed engine exposed automatic rich initial-state variation below its released task or scenario layer."
+  },
+  "classification_note": "This is not an executed experiment attempt and is not presented as one."
+}
